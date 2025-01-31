@@ -1,3 +1,3 @@
 Welcome to the Laboratoire_2 wiki!
-![exr4](https://github.com/user-attachments/assets/26ee5014-f36e-4070-93e5-8ffc3f0760d2)
 
+![lab 2](https://github.com/user-attachments/assets/f1ac791b-9e76-4bae-8242-28e4c3ad3245)
